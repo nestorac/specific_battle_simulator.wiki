@@ -1,0 +1,3 @@
+# Specific Battle Simulator
+
+Welcome. We plan to develop a simple RTS with a specific set of rules and specific units. We will also implement network play. It will be simple, but try to get more complex, like Warhammer or Kings of War.
